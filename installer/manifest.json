@@ -1,0 +1,19 @@
+{
+  "file": "Paseo-Setup-0.22.4-x64.exe",
+  "version": "0.22.4",
+  "size": 166136544,
+  "sha256": "be2210eb63b3c1995a60111dfcf458215dc3295c16e8207d398e85de47d513e6",
+  "source": "https://github.com/getpaseo/paseo/releases/tag/v0.22.4",
+  "parts": [
+    {
+      "name": "Paseo-Setup-0.22.4-x64.exe.part001",
+      "size": 90000000,
+      "sha256": "d7bf8ba1f760062a764f4c32410c1ce2c01dbb5051a278ad422e2c933c73c9e0"
+    },
+    {
+      "name": "Paseo-Setup-0.22.4-x64.exe.part002",
+      "size": 76136544,
+      "sha256": "aa958794f44b8d5e39102f2ea3404c8763ba31ee5a3b361b795daf4ac102a99f"
+    }
+  ]
+}
